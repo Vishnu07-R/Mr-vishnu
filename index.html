@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vishnu | AI&DS Portfolio</title>
+  <meta name="description" content="Vishnu | AI & Data Science Portfolio">
+  <meta property="og:title" content="Vishnu | AI&DS Portfolio">
+  <meta property="og:description" content="Passionate about machine learning, data analytics & building intelligent systems that solve real-world problems.">
+  <meta property="og:image" content="profile.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="shortcut icon" href="favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav aria-label="Main navigation">
+    <div class="nav-logo">V<span>.</span>AI</div>
+    <ul class="nav-links">
+      <li><a href="#home">home</a></li>
+      <li><a href="#about">about</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#certifications">certs</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navMobile">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </nav>
+  <div class="nav-mobile" id="navMobile" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="#home" onclick="closeMenu()">home</a>
+    <a href="#about" onclick="closeMenu()">about</a>
+    <a href="#skills" onclick="closeMenu()">skills</a>
+    <a href="#projects" onclick="closeMenu()">projects</a>
+    <a href="#certifications" onclick="closeMenu()">certs</a>
+    <a href="#contact" onclick="closeMenu()">contact</a>
+  </div>
+
+  <!-- HOME -->
+  <section id="home">
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-content">
+      <div class="hero-tag">AI &amp; Data Science · 3rd Year</div>
+      <h1 class="hero-name"><span class="hero-name-accent">VISHNU</span></h1>
+      <p class="hero-subtitle">Building the <span>future</span> with data</p>
+      <p class="hero-desc">
+        &gt; Passionate about machine learning, data analytics &amp; building<br>
+        intelligent systems that solve real-world problems.<span class="blink">_</span>
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">6+</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">AI&DS</span>
+          <span class="stat-label">Department</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <p class="section-label">001 — About</p>
+      <h2 class="section-title">Who Am <span class="accent">I</span></h2>
+      <div class="about-grid">
+        <div>
+          <div class="about-avatar-wrap">
+            <div class="about-avatar has-photo loading" id="avatarBox">
+              <!-- Place your real profile photo file in the folder and update this filename if needed -->
+              <img src="profile.jpeg" alt="Vishnu" loading="lazy" decoding="async" width="240" height="240" onerror="this.onerror=null;this.src='profile-placeholder.svg';" />
+            </div>
+            <span class="corner-tag tl">ID:001</span>
+            <span class="corner-tag br">AI&DS</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>
+            Hey! I'm <strong>Vishnu</strong>, a 3rd year B.Tech student specialising in Artificial Intelligence & Data
+            Science at <strong style="color:var(--cyan)">Achariya College of Engineering Technology</strong>. I'm passionate about turning raw
+            data into meaningful insights and building intelligent systems that can reason and learn.
+          </p>
+          <p>
+            I enjoy working on machine learning projects, exploring neural networks, and experimenting with data
+            visualisation. My goal is to leverage AI to solve complex real-world problems.
+          </p>
+          <div class="about-info">
+            <div class="info-item">
+              <span class="info-label">Degree</span>
+              <span class="info-value">B.Tech AI&DS</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Year</span>
+              <span class="info-value">3rd Year</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Focus</span>
+              <span class="info-value">AI Engineer</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Status</span>
+              <span class="info-value" style="color:var(--green)">Open to Internship</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-inner">
+      <p class="section-label">002 — Skills</p>
+      <h2 class="section-title">Tech <span class="accent">Stack</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <p class="skill-cat-title">// Programming</p>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Python</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:80%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">SQL</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:70%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">PHP</span>
+              <span class="skill-pct">60%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:60%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <p class="skill-cat-title">// AI / ML</p>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Machine Learning</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:80%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">TensorFlow / Keras</span>
+              <span class="skill-pct">65%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:65%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Scikit-Learn</span>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:78%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <p class="skill-cat-title">// Data Tools</p>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Pandas / NumPy</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:85%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Matplotlib / Seaborn</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:75%"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-name-row">
+              <span class="skill-name">Power BI</span>
+              <span class="skill-pct">60%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-fill" style="--w:60%"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-inner">
+      <p class="section-label">003 — Projects</p>
+      <h2 class="section-title">What I've <span class="accent">Built</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-glow"></div>
+          <div class="project-num">01</div>
+          <span class="project-tag">Machine Learning</span>
+          <h3 class="project-title">Sentiment Analysis Engine</h3>
+          <p class="project-desc">Built an LSTM-based sentiment pipeline to classify Twitter text as positive or negative, with optimized preprocessing and 90%+ accuracy on real-world data.</p>
+          <div class="project-tech">
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">LSTM</span>
+            <span class="tech-pill">NLTK</span>
+            <span class="tech-pill">Keras</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-glow"></div>
+          <div class="project-num">02</div>
+          <span class="project-tag">Data Analysis</span>
+          <h3 class="project-title">COVID-19 Data Dashboard</h3>
+          <p class="project-desc">Interactive dashboard ingests live COVID-19 data, visualises case and vaccination trends, and provides stakeholder-ready demographic insights.</p>
+          <div class="project-tech">
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">Pandas</span>
+            <span class="tech-pill">Plotly</span>
+            <span class="tech-pill">Dash</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-glow"></div>
+          <div class="project-num">03</div>
+          <span class="project-tag">Deep Learning</span>
+          <h3 class="project-title">Image Classifier CNN</h3>
+          <p class="project-desc">Built a CNN for CIFAR-10 image classification using augmentation and transfer learning to reach 88% test accuracy.</p>
+          <div class="project-tech">
+            <span class="tech-pill">TensorFlow</span>
+            <span class="tech-pill">CNN</span>
+            <span class="tech-pill">NumPy</span>
+            <span class="tech-pill">OpenCV</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-glow"></div>
+          <div class="project-num">04</div>
+          <span class="project-tag">Predictive Analytics</span>
+          <h3 class="project-title">Student Grade Predictor</h3>
+          <p class="project-desc">ML regression model predicting student grades from study hours, attendance, and past scores, validated with cross-validation for reliable forecasts.</p>
+          <div class="project-tech">
+            <span class="tech-pill">Scikit-Learn</span>
+            <span class="tech-pill">Regression</span>
+            <span class="tech-pill">Seaborn</span>
+            <span class="tech-pill">Flask</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-glow"></div>
+          <div class="project-num">05</div>
+          <span class="project-tag">Web Scraping</span>
+          <h3 class="project-title">Price Tracker Bot</h3>
+          <p class="project-desc">Automated price tracker that scrapes e-commerce listings, logs price history, and sends email alerts when monitored items drop below target thresholds.</p>
+          <div class="project-tech">
+            <span class="tech-pill">Python</span>
+            <span class="tech-pill">BeautifulSoup</span>
+            <span class="tech-pill">Selenium</span>
+            <span class="tech-pill">SMTP</span>
+          </div>
+          <div class="project-links"><a href="https://github.com/Vishnu07-R/project" target="_blank"
+              class="project-link-btn">⬡ GitHub</a></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="section-inner">
+      <p class="section-label">004 — Certifications</p>
+      <h2 class="section-title">Credentials &amp; <span class="accent">Certs</span></h2>
+      <div class="certs-grid">
+
+        <div class="cert-card">
+          <span class="cert-icon">🧠</span>
+          <p class="cert-issuer">Google</p>
+          <p class="cert-name">Machine Learning Crash Course</p>
+          <span class="cert-year">2024</span>
+        </div>
+
+        <div class="cert-card">
+          <span class="cert-icon">📊</span>
+          <p class="cert-issuer">IBM</p>
+          <p class="cert-name">Data Science Professional Certificate</p>
+          <span class="cert-year">2024</span>
+        </div>
+
+        <div class="cert-card">
+          <span class="cert-icon">🐍</span>
+          <p class="cert-issuer">Coursera</p>
+          <p class="cert-name">Python for Everybody Specialization</p>
+          <span class="cert-year">2023</span>
+        </div>
+
+        <div class="cert-card">
+          <span class="cert-icon">🔗</span>
+          <p class="cert-issuer">DeepLearning.AI</p>
+          <p class="cert-name">Neural Networks &amp; Deep Learning</p>
+          <span class="cert-year">2024</span>
+        </div>
+
+        <div class="cert-card">
+          <span class="cert-icon">⚡</span>
+          <p class="cert-issuer">NPTEL</p>
+          <p class="cert-name">Introduction to Machine Learning</p>
+          <span class="cert-year">2024</span>
+        </div>
+
+        <div class="cert-card">
+          <span class="cert-icon">📈</span>
+          <p class="cert-issuer">Microsoft</p>
+          <p class="cert-name">Azure AI Fundamentals (AI-900)</p>
+          <span class="cert-year">2025</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <p class="section-label">005 — Contact</p>
+      <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+      <div class="contact-layout">
+        <div class="contact-intro">
+          <p>
+            I'm always open to new opportunities, collaborations, and interesting conversations about AI & Data Science.
+            Whether you have a project idea or just want to connect, feel free to reach out.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:vishnuravindran0711@gmail.com" class="contact-link">
+              <div class="cl-icon">✉</div>
+              <div>
+                <span class="cl-label">Email</span>
+                <span class="cl-value">vishnuravindran0711@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/vishnu-ravindran-b6018a40b/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <div class="cl-icon">in</div>
+              <div>
+                <span class="cl-label">LinkedIn</span>
+                <span class="cl-value">linkedin.com/in/vishnu-ravindran-b6018a40b</span>
+              </div>
+            </a>
+            <a href="https://github.com/Vishnu07-R" target="_blank" class="contact-link">
+              <div class="cl-icon">gh</div>
+              <div>
+                <span class="cl-label">GitHub</span>
+                <span class="cl-value">github.com/Vishnu07-R</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div>
+          <form id="contactForm" class="contact-form" onsubmit="handleForm(event)">
+            <div class="form-group">
+              <label for="user_name">Your Name</label>
+              <input type="text" id="user_name" name="user_name" placeholder="Enter your name" required aria-required="true" />
+              <span class="form-error" id="user_name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="user_email">Email Address</label>
+              <input type="email" id="user_email" name="user_email" placeholder="your@email.com" required aria-required="true" />
+              <span class="form-error" id="user_email-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Your message here..." required aria-required="true"></textarea>
+              <span class="form-error" id="message-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; border:none; cursor:pointer;">Send
+              Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume-section">
+    <div class="resume-card">
+      <div class="resume-icon">📄</div>
+      <h3>DOWNLOAD RESUME</h3>
+      <p>Get a full overview of my skills, education, and project experience in one document.</p>
+      <a href="resume.pdf" download class="btn btn-primary">Download CV.pdf</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Designed &amp; Built by <span>VISHNU</span> · AI &amp; Data Science · <span>2026</span></p>
+  </footer>
+
+  <script src="https://cdn.emailjs.com/sdk/3.2.0/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
